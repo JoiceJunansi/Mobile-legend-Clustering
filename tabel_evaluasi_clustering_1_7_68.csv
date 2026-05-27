@@ -1,0 +1,4 @@
+algorithm,best_params,n_clusters_total,noise_ratio,silhouette,davies_bouldin,calinski_harabasz,rank_silhouette,rank_db,final_rank_score
+KMeans,k=3,3,0.0,0.3815420633056053,0.9323569380797956,4291.346195358672,3.0,3.0,6.0
+Agglomerative,"linkage=average, k=2",2,0.0,0.4272149794645059,0.45167820875758,45.84451918596999,2.0,2.0,4.0
+DBSCAN,"eps=0.4, min_samples=8",2,0.01488970588235294,0.4299728595512305,0.4305657250876258,41.42122300014352,1.0,1.0,2.0
